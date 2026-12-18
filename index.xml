@@ -8,18 +8,7 @@
 &lt;p&gt;Travel agencies often struggle with manual price updates and inconsistent layouts across hundreds of holiday packages. The objective was to replace a fragmented manual process with a &lt;strong&gt;centralized management system&lt;/strong&gt; that allows non-technical staff to update pricing, discounts, and hotel ratings across the entire site instantly.&lt;/p&gt;
 &lt;h2 id="technical-implementation"&gt;Technical Implementation&lt;/h2&gt;
 &lt;h3 id="1-custom-post-type-architecture"&gt;1. Custom Post Type Architecture&lt;/h3&gt;
-&lt;p&gt;I designed a specialized &lt;code&gt;Tour Package&lt;/code&gt; post type using the WordPress Metadata API. This separates the raw package data (pricing, duration, ratings) from the presentation layer, ensuring data integrity and allowing for easy future migrations.&lt;/p&gt;</description></item><item><title/><link>https://jitendraghodela.github.io/blog/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://jitendraghodela.github.io/blog/</guid><description>&lt;!-- test md here content here --&gt;
-&lt;h1 id="welcome-to-my-test-blog-post"&gt;Welcome to My Test Blog Post&lt;/h1&gt;
-&lt;p&gt;This is a sample blog post created to test the Markdown rendering capabilities of the site. Below you will find various elements commonly used in blog entries.&lt;/p&gt;
-&lt;h2 id="features-of-markdown"&gt;Features of Markdown&lt;/h2&gt;
-&lt;p&gt;Markdown allows you to easily format text using simple syntax. Here are some of the things you can do:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Bold text&lt;/strong&gt; and &lt;em&gt;italicized text&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;Create &lt;a href="https://example.com"&gt;links&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Organize information with bullet points.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="code-example"&gt;Code Example&lt;/h3&gt;
-&lt;p&gt;You can also include code snippets for technical posts:&lt;/p&gt;</description></item><item><title/><link>https://jitendraghodela.github.io/posts/first-post/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://jitendraghodela.github.io/posts/first-post/</guid><description>&lt;p&gt;��-�-�-�
+&lt;p&gt;I designed a specialized &lt;code&gt;Tour Package&lt;/code&gt; post type using the WordPress Metadata API. This separates the raw package data (pricing, duration, ratings) from the presentation layer, ensuring data integrity and allowing for easy future migrations.&lt;/p&gt;</description></item><item><title/><link>https://jitendraghodela.github.io/posts/first-post/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://jitendraghodela.github.io/posts/first-post/</guid><description>&lt;p&gt;��-�-�-�
 �t�i�t�l�e�:� �M�y� �F�i�r�s�t� �P�o�s�t�
 �d�r�a�f�t�:� �f�a�l�s�e�
 �-�-�-�
