@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Bootstrap on Senior Frontend Architect &amp; SEO Engineer</title><link>https://jitendraghodela.github.io/tech/bootstrap/</link><description>Recent content in Bootstrap on Senior Frontend Architect &amp; SEO Engineer</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Wed, 30 Dec 2026 04:00:00 +0530</lastBuildDate><atom:link href="https://jitendraghodela.github.io/tech/bootstrap/index.xml" rel="self" type="application/rss+xml"/><item><title>TripOps CRM</title><link>https://jitendraghodela.github.io/projects/tripops-crm/</link><pubDate>Wed, 30 Dec 2026 04:00:00 +0530</pubDate><guid>https://jitendraghodela.github.io/projects/tripops-crm/</guid><description>&lt;h2 id="the-business-problem"&gt;The business problem&lt;/h2&gt;
+&lt;p&gt;Travel agencies need more than a contact form. Staff must collect enquiries, qualify leads, discuss travel requirements, prepare quotations, record customer decisions and coordinate bookings. Keeping the stages connected is the purpose of TripOps CRM.&lt;/p&gt;
+&lt;p&gt;This is an in-development project overview, not a claim of a completed client deployment or measured business impact.&lt;/p&gt;
+&lt;h2 id="workflow"&gt;Workflow&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Lead:&lt;/strong&gt; Capture the enquiry and relevant travel requirements.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quotation:&lt;/strong&gt; Organize the proposed itinerary, pricing and services.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Booking:&lt;/strong&gt; Convert an approved proposal into a booking record.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Payment:&lt;/strong&gt; Track the agreed price and payment-related data.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Operations:&lt;/strong&gt; Coordinate itinerary, hotel and trip information.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Trip:&lt;/strong&gt; Follow the travel process through completion.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Feedback:&lt;/strong&gt; Record customer feedback for subsequent follow-up.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="engineering-considerations"&gt;Engineering considerations&lt;/h2&gt;
+&lt;p&gt;The design uses PHP and Laravel with MySQL-backed records and REST API-oriented modules. An important concern is preserving reliable relationships between the lead, accepted quotation and booking. Input validation, authorization checks and transaction boundaries need to be considered at these transitions, rather than relying on a frontend status change alone.&lt;/p&gt;</description></item></channel></rss>
